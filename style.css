@@ -1,0 +1,98 @@
+* {
+  margin: 5px;
+  padding: 5;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Common container */
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header, footer {
+  background: lightblue;
+  padding: 20px;
+  text-align: center;
+}
+
+main {
+  flex: 1;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 20%;
+  background: lightgreen;
+}
+
+/* Layout 1 */
+.layout1 .content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.layout1 .top-box {
+  background: pink;
+  height: 80px;
+}
+.layout1 .middle-box {
+  flex: 1;
+  background: beige;
+}
+.layout1 .bottom-box {
+  background: orange;
+  height: 50px;
+}
+
+/* Layout 2 */
+.layout2 .content {
+  flex: 1;
+  display: flex;
+}
+.layout2 .box {
+  flex: 1;
+  background: beige;
+  margin: 5px;
+}
+
+/* Layout 3 */
+.layout3 header {
+  display: flex;
+  align-items: center;
+}
+.layout3 footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.circle {
+  width: 40px;
+  height: 40px;
+  background: pink;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.layout3 .content {
+  flex: 1;
+  display: flex;
+}
+.layout3 .box {
+  flex: 1;
+  background: beige;
+  margin: 5px;
+}
+/* Global text style */
+body {  
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;   /* default text size */
+  color: #333;       /* text color */
+  margin: 0;
+  padding: 0;
+}
